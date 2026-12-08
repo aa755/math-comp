@@ -1,0 +1,14 @@
+(include_subdirs qualified)
+
+(rocq.theory
+ (name mathcomp.algebra)
+ (package rocq-mathcomp-algebra)
+ (flags :standard -w -projection-no-head-constant -w -redundant-canonical-projection -w -notation-overridden -w -ambiguous-paths -w -notation-for-abbreviation -w -deprecated-lookup-elim-by-name -w -rewrite-rw -w -deprecated -w -elpi.accumulate-syntax -w -elpi.flex-clause -w -implicit-create-rewrite-hint-db)
+ (plugins rocq-elpi.elpi)
+ (theories Stdlib mathcomp.boot mathcomp.order mathcomp.ssreflect mathcomp.finite_group HB elpi elpi_elpi elpi.apps.locker))
+
+(rule
+ (target mc_algebra_elpi_copy.v)
+ (deps (glob_files *.elpi))
+ (action
+  (with-stdout-to %{target} (echo "(* stage algebra .elpi files into _build *)"))))

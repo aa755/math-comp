@@ -1,0 +1,6 @@
+(rocq.theory
+ (name mathcomp.ssreflect)
+ (package rocq-mathcomp-ssreflect)
+ (flags :standard -w -projection-no-head-constant -w -redundant-canonical-projection -w -notation-overridden -w -ambiguous-paths -w -notation-for-abbreviation -w -deprecated-lookup-elim-by-name -w -rewrite-rw -w -deprecated -w -elpi.accumulate-syntax -w -elpi.flex-clause)
+ (plugins rocq-elpi.elpi)
+ (theories Stdlib mathcomp.boot mathcomp.order HB elpi elpi_elpi elpi.apps.locker))

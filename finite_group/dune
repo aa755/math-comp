@@ -1,0 +1,6 @@
+(rocq.theory
+ (name mathcomp.finite_group)
+ (package rocq-mathcomp-finite-group)
+ (flags :standard -w -projection-no-head-constant -w -redundant-canonical-projection -w -notation-overridden -w -ambiguous-paths -w -notation-for-abbreviation -w -deprecated-lookup-elim-by-name -w -rewrite-rw -w -deprecated -w -elpi.accumulate-syntax -w -elpi.flex-clause -w -implicit-create-rewrite-hint-db)
+ (plugins rocq-elpi.elpi)
+ (theories Stdlib mathcomp.boot mathcomp.order mathcomp.ssreflect HB elpi elpi_elpi elpi.apps.locker))
